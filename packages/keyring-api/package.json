@@ -45,7 +45,7 @@
     "webextension-polyfill": "^0.12.0"
   },
   "devDependencies": {
-    "@lavamoat/allow-scripts": "^3.2.1",
+    "@lavamoat/allow-scripts": "^5.1.1",
     "@lavamoat/preinstall-always-fail": "^2.1.0",
     "@metamask/auto-changelog": "^3.4.4",
     "@metamask/providers": "^17.2.0",
